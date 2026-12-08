@@ -1,0 +1,13 @@
+torch>=2.2
+transformers>=4.40
+datasets>=2.19
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+gensim>=4.3
+sentence-transformers>=2.7
+gradio>=5.0
+joblib
+ipykernel

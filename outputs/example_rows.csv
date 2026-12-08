@@ -1,0 +1,6 @@
+text,label,intent
+"If I'm getting my identity verified, what all do I need?",69,verify_my_identity
+How do i find my top-up card's verification code?,71,verify_top_up
+Is there a limit to the number of disposable cards per day?,29,disposable_card_limits
+"My card was declined and I did not receive money from the ATM earlier, yet it show on my account that it is pending.",46,pending_cash_withdrawal
+What should I do if I don't know my password?,44,passcode_forgotten

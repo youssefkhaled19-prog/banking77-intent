@@ -1,0 +1,4 @@
+model,val accuracy,val macro-F1,test accuracy,test macro-F1
+TF-IDF + LinearSVC,0.9001,0.8975,0.9091,0.9092
+BiLSTM + GloVe,0.9041,0.9025,0.8994,0.8995
+BERT (fine-tuned),0.9221,0.9204,0.9334,0.9334

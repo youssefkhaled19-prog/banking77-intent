@@ -1,0 +1,55 @@
+{
+  "dataset": "PolyAI/banking77",
+  "split_sizes": {
+    "train": 9002,
+    "val": 1001,
+    "test": 3080
+  },
+  "num_intents": 77,
+  "transformer": "bert-base-uncased",
+  "tfidf_classifier": "LinearSVC C=3",
+  "best_model": "BERT (fine-tuned)",
+  "results": {
+    "TF-IDF + LinearSVC": {
+      "val": {
+        "accuracy": 0.9000999000999002,
+        "macro_f1": 0.8974848383492705
+      },
+      "test": {
+        "accuracy": 0.9090909090909091,
+        "macro_f1": 0.909199816377621
+      }
+    },
+    "BiLSTM + GloVe": {
+      "val": {
+        "accuracy": 0.9040959040959041,
+        "macro_f1": 0.9024951008604
+      },
+      "test": {
+        "accuracy": 0.8993506493506493,
+        "macro_f1": 0.899469580565166
+      }
+    },
+    "BERT (fine-tuned)": {
+      "val": {
+        "accuracy": 0.922077922077922,
+        "macro_f1": 0.9204399405478312
+      },
+      "test": {
+        "accuracy": 0.9334415584415584,
+        "macro_f1": 0.9334448828113432
+      }
+    }
+  },
+  "zero_shot_test": {
+    "accuracy": 0.6224025974025974,
+    "macro_f1": 0.6119078771235897
+  },
+  "num_test_errors_best": 205,
+  "error_type_counts": {
+    "Overlapping intents (same topic)": 126,
+    "Confident but wrong (possible label noise)": 51,
+    "Ambiguous or multi-intent query": 27,
+    "Short / underspecified query": 1
+  }
+}
